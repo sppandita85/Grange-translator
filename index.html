@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English → French Translator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>English &rarr; French Translator</h1>
+      <p class="subtitle">Type English on the left, get French on the right.</p>
+    </header>
+
+    <section class="translator">
+      <div class="panel">
+        <label for="source">English</label>
+        <textarea id="source" placeholder="Type something to translate..." autofocus></textarea>
+        <div class="panel-footer">
+          <span id="char-count">0 characters</span>
+          <button id="clear-btn" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <label for="target">French</label>
+        <textarea id="target" placeholder="Translation will appear here..." readonly></textarea>
+        <div class="panel-footer">
+          <span id="status">Idle</span>
+          <button id="copy-btn" type="button">Copy</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Powered by the free <a href="https://mymemory.translated.net/" target="_blank" rel="noopener">MyMemory</a> translation API.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
